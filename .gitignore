@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.streamlit/secrets.toml
+/.playwright-mcp/
+*.log
+
+# 天池原始数据及逐条预测和残差记录在本地保留。
+/data/raw/
+/outputs/testA_predictions.csv
+/outputs/validation_residual_sample.csv
+
+# 第三方课程参考资料在本地保留。
+/参考资料/
+/docs/课程资料提取.txt
