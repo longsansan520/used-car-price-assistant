@@ -1,0 +1,43 @@
+{
+  "target": "price",
+  "train_rows": 40000,
+  "validation_rows": 30000,
+  "training_sample_limit": 40000,
+  "random_state": 42,
+  "best_configuration": "hist_gradient_lr_0.05_iter_250",
+  "best_validation_metrics": {
+    "mae": 704.2377191019821,
+    "mse": 2201897.828358899,
+    "rmse": 1483.879317316236,
+    "r2": 0.9598347295152831
+  },
+  "feature_columns": [
+    "regDate",
+    "model",
+    "brand",
+    "bodyType",
+    "fuelType",
+    "gearbox",
+    "power",
+    "kilometer",
+    "notRepairedDamage",
+    "regionCode",
+    "creatDate",
+    "v_0",
+    "v_1",
+    "v_2",
+    "v_3",
+    "v_4",
+    "v_5",
+    "v_6",
+    "v_7",
+    "v_8",
+    "v_9",
+    "v_10",
+    "v_11",
+    "v_12",
+    "v_13",
+    "v_14"
+  ],
+  "data_note": "历史天池交易数据，主要集中于2016年附近；不代表当前市场报价。"
+}

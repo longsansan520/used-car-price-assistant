@@ -1,0 +1,46 @@
+{
+  "best_configuration": "product_hist_gradient_lr_0.05_iter_250",
+  "best_validation_metrics": {
+    "model_family": "产品字段直方图梯度提升",
+    "configuration": "product_hist_gradient_lr_0.05_iter_250",
+    "mae": 1570.391406035532,
+    "mse": 9874051.716902364,
+    "rmse": 3142.3003861665366,
+    "r2": 0.8198853948254934,
+    "fit_seconds": 8.26
+  },
+  "feature_columns": [
+    "regDate",
+    "bodyType",
+    "fuelType",
+    "gearbox",
+    "power",
+    "kilometer",
+    "notRepairedDamage"
+  ],
+  "excluded_anonymous_features": [
+    "model",
+    "brand",
+    "regionCode",
+    "creatDate",
+    "v_0",
+    "v_1",
+    "v_2",
+    "v_3",
+    "v_4",
+    "v_5",
+    "v_6",
+    "v_7",
+    "v_8",
+    "v_9",
+    "v_10",
+    "v_11",
+    "v_12",
+    "v_13",
+    "v_14"
+  ],
+  "train_rows": 40000,
+  "validation_rows": 30000,
+  "training_sample_limit": 40000,
+  "data_note": "历史交易数据，主要集中于2016年附近；不可代表当前市场报价。"
+}
