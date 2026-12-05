@@ -1,0 +1,95 @@
+{
+  "validation_rows": 30000,
+  "prediction_negative_before_clipping": 15,
+  "price_band_metrics": [
+    {
+      "price_band": "≤1,000",
+      "sample_count": 6020,
+      "mae": 235.0918759520589,
+      "median_absolute_error": 105.50579960173923,
+      "mean_residual": 175.95326067226088
+    },
+    {
+      "price_band": "1,001–3,000",
+      "sample_count": 8543,
+      "mae": 376.44601556194397,
+      "median_absolute_error": 218.69185680129885,
+      "mean_residual": 123.39845479353116
+    },
+    {
+      "price_band": "3,001–7,500",
+      "sample_count": 7794,
+      "mae": 683.554654082445,
+      "median_absolute_error": 448.1872831024366,
+      "mean_residual": 34.59738861079764
+    },
+    {
+      "price_band": "7,501–20,000",
+      "sample_count": 6210,
+      "mae": 1162.2741626115048,
+      "median_absolute_error": 759.547325287419,
+      "mean_residual": -185.58359122210365
+    },
+    {
+      "price_band": ">20,000",
+      "sample_count": 1433,
+      "mae": 2753.914382322625,
+      "median_absolute_error": 1543.3312635268449,
+      "mean_residual": -920.6037155080538
+    }
+  ],
+  "top_permutation_features": [
+    {
+      "feature": "v_3",
+      "mae_increase": 2400.2464458785294,
+      "std": 26.84549734602306
+    },
+    {
+      "feature": "v_0",
+      "mae_increase": 1754.043116356622,
+      "std": 11.341879151546866
+    },
+    {
+      "feature": "regDate",
+      "mae_increase": 843.6364623803587,
+      "std": 1.6196730522327882
+    },
+    {
+      "feature": "v_12",
+      "mae_increase": 800.8175704319566,
+      "std": 3.6301726343155956
+    },
+    {
+      "feature": "v_10",
+      "mae_increase": 157.52279963210958,
+      "std": 6.470255091619898
+    },
+    {
+      "feature": "kilometer",
+      "mae_increase": 152.34290654067095,
+      "std": 10.913376963281383
+    },
+    {
+      "feature": "power",
+      "mae_increase": 134.8861905408028,
+      "std": 2.086037104540015
+    },
+    {
+      "feature": "v_14",
+      "mae_increase": 115.3794582887195,
+      "std": 4.193537489835587
+    },
+    {
+      "feature": "v_6",
+      "mae_increase": 84.02492601171798,
+      "std": 1.2930218266940445
+    },
+    {
+      "feature": "v_8",
+      "mae_increase": 80.3557848350332,
+      "std": 1.684295823328291
+    }
+  ],
+  "importance_method": "3,000 validation samples, 3 repeats, scoring=negative MAE",
+  "interpretation_note": "置换重要性表示模型预测依赖度，不代表因果关系；匿名特征不作业务含义解释。"
+}

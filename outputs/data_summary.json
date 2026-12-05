@@ -1,0 +1,84 @@
+{
+  "train_shape": [
+    150000,
+    31
+  ],
+  "train_source_rows": 150000,
+  "train_dropped_malformed_rows": 0,
+  "test_shape": [
+    50000,
+    30
+  ],
+  "test_dropped_malformed_rows": 0,
+  "sample_shape": [
+    50000,
+    2
+  ],
+  "target": {
+    "count": 150000,
+    "mean": 5923.327333333334,
+    "median": 3250.0,
+    "min": 11.0,
+    "max": 99999.0,
+    "quantiles": {
+      "0.01": 150.0,
+      "0.25": 1300.0,
+      "0.5": 3250.0,
+      "0.75": 7700.0,
+      "0.95": 19970.0,
+      "0.99": 34950.0
+    }
+  },
+  "missing_values": {
+    "model": 1,
+    "bodyType": 4506,
+    "fuelType": 8680,
+    "gearbox": 5981,
+    "notRepairedDamage": 24324
+  },
+  "fuel_type_counts": {
+    "0.0": 91656,
+    "1.0": 46991,
+    "2.0": 2212,
+    "3.0": 262,
+    "4.0": 118,
+    "5.0": 45,
+    "6.0": 36,
+    "nan": 8680
+  },
+  "duplicate_rows": 0,
+  "train_columns": [
+    "SaleID",
+    "name",
+    "regDate",
+    "model",
+    "brand",
+    "bodyType",
+    "fuelType",
+    "gearbox",
+    "power",
+    "kilometer",
+    "notRepairedDamage",
+    "regionCode",
+    "seller",
+    "offerType",
+    "creatDate",
+    "price",
+    "v_0",
+    "v_1",
+    "v_2",
+    "v_3",
+    "v_4",
+    "v_5",
+    "v_6",
+    "v_7",
+    "v_8",
+    "v_9",
+    "v_10",
+    "v_11",
+    "v_12",
+    "v_13",
+    "v_14"
+  ],
+  "test_has_target": false
+}
